@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nimba County - Discover Natural Beauty</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🌄 Explore Nimba County</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="navMenu">
+                <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                <li><a href="#things-to-do" onclick="closeMenu()">Things to Do</a></li>
+                <li><a href="#where-to-stay" onclick="closeMenu()">Where to Stay</a></li>
+                <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+                <li><a href="#plan-trip" onclick="closeMenu()">Plan Your Trip</a></li>
+                <li><a href="#events" onclick="closeMenu()">Events</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Nimba County</h1>
+            <p>Where Natural Beauty Meets Adventure</p>
+            <a href="#" class="cta-button" onclick="openReservation(); return false;">Make a Reservation</a>
+        </div>
+    </section>
+
+    <section id="things-to-do" class="things-to-do">
+        <h2>Things to Do</h2>
+        <div class="activities">
+            <div class="card">
+                <h3>🥾 Hiking</h3>
+                <p>Explore the majestic Mount Nimba and surrounding trails. Experience breathtaking views and diverse wildlife on guided mountain treks.</p>
+            </div>
+            <div class="card">
+                <h3>🦁 Wildlife Watching</h3>
+                <p>Discover rare species and unique ecosystems. The Mount Nimba Nature Reserve is home to endemic species found nowhere else on Earth.</p>
+            </div>
+            <div class="card">
+                <h3>🏛️ Cultural Tours</h3>
+                <p>Immerse yourself in local traditions and heritage. Visit traditional villages and experience authentic Liberian culture.</p>
+            </div>
+            <div class="card">
+                <h3>📸 Photography</h3>
+                <p>Capture stunning landscapes and natural beauty. From misty mountains to crystal-clear lakes, every view is picture-perfect.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="where-to-stay" class="where-to-stay">
+        <h2>Where to Stay</h2>
+        <div class="accommodations">
+            <div class="card">
+                <div class="card-image">
+                    <span>Hotel Image 1<br>200x200px</span>
+                    <img src="image/room.jpg" alt="Mount Nimba Louge">
+                </div>
+                <h3>🏠 Noble House Motel</h3>
+                <p><strong>Location:</strong> Yekepa (base of Mount Nimba)</p>
+                <p>The closest accommodation option to Mount Nimba, ideal for hikers and
+                     mountain enthusiasts.</p>
+                <p>Comfortable and affordable accommodations with local hospitality.
+                     Perfect for budget-conscious travelers seeking authentic experiences.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <span>Hotel Image 2<br>200x200px</span>
+                    <img src="image/jac.jpg" alt="Jackie's Guesthouse">
+                </div>
+                <h3>🏡 Jackie's Guesthouse</h3>
+                <p><strong>Location:</strong> Ganta (entrance to the city)</p>
+                <p>Modern hotel with excellent facilities for both leisure and business travelers.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <span>Hotel Image 3<br>200x200px</span>
+                     <img src="image/alvino.webp" alt="Alvino Hotel">
+                </div>
+                <h3>🏢 Alvino Hotel</h3>
+                <p><strong>Location:</strong> Ganta</p>
+                <p>Expanding modern hotel with ambitious development plans.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <span>Hotel Image 4<br>200x200px</span>
+                     <img src="image/peo.jpg" alt="nimba-ecolodge">
+                </div>
+                
+                <h3>🌿 🏡 Nimba Ecolodge & Reserve</h3>
+                <strong>Location:</strong> East Nimba Nature Reserve, next to Blue Lake</p>
+                <p>The premier eco-friendly accommodation in the region, offering a sustainable
+                     mountain lodge experience.</p>
+                <p>Luxury eco-resort with panoramic mountain views. Enjoy premium
+                     amenities while staying connected to nature.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <span>Hotel Image 5<br>200x200px</span>
+                    <img src="image/beer.jpg" alt="Summit View Hotel">
+                </div>
+                <h3>🛏️ Beer Garden</h3>
+                <p>Experience traditional hospitality with modern comfort. Rich cultural ambiance with all essential amenities.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <span>Hotel Image 7<br>200x200px</span>
+                    <img src="image/summit.jpg" alt="Mountain Vista">
+                </div>
+                <h3>🌄 Mountain Vista Lodge</h3>
+                <p>Breathtaking views from every room. Wake up to stunning sunrise 
+                    over Mount Nimba every morning.</p>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <span>Hotel Image 8<br>200x200px</span>
+                    <img src="image/pool.jpg" alt="Pool Palace Hotel">
+                </div>
+                <h3>🏘️ Pool Palace Hotel</h3>
+                <p>Immersive cultural experience in traditional village setting. Learn local customs while enjoying comfortable accommodations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Photo & Video Gallery</h2>
+        <div class="gallery">
+            <div class="gallery-item placeholder">
+                <span>Image 1 - 300x300px</span>
+                  <img src="image/jac.jpg" alt="Jackie's Guesthouse">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 2 - 300x300px</span>
+                  <img src="image/peo.jpg" alt="Eco-Lodges">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 3 - 300x300px</span>
+                  <img src="image/beer.jpg" alt="beer-garden">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 4 - 300x300px</span>
+                  <img src="image/pool.jpg" alt="pool-palace">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 5 - 300x300px</span>
+                  <img src="image/mo.jpg" alt="Nimba">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 6 - 300x300px</span>
+                <img src="image/blu.jpg" alt="Room">
+                </div>
+                     <div class="gallery-item placeholder">
+                <span>Image 7 - 300x300px</span>
+                  <img src="image/mount.jpg" alt="Room">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 8 - 300x300px</span>
+                  <img src="image/summit.jpg" alt="Mount">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 9 - 300x300px</span>
+                  <img src="image/room.jpg" alt="Room">
+            </div>
+            <div class="gallery-item placeholder">
+                <span>Image 10- 300x300px</span>
+                  <img src="image/wo.jpg" alt="Room">
+            </div>
+        </div>
+    </section>
+
+    <section id="plan-trip" class="plan-trip">
+        <h2>Plan Your Trip</h2>
+        <div class="trip-info">
+            <div class="info-box">
+                <h3>🗺️ Travel Tips</h3>
+                <p>Best time to visit: November to April (dry season)</p>
+                <p>Bring comfortable hiking shoes and light clothing</p>
+                <p>Don't forget your camera and binoculars</p>
+            </div>
+            <div class="info-box">
+                <h3>🛡️ Safety Information</h3>
+                <p>Always travel with a local guide for mountain treks</p>
+                <p>Stay hydrated and bring water purification tablets</p>
+                <p>Respect local wildlife and maintain safe distances</p>
+            </div>
+            <div class="info-box">
+                <h3>📞 Contact Information</h3>
+                <p>Tourism Board: +231-776-227-440</p>
+                <p>Email: info@explorenimbacounty.com</p>
+                <p>Emergency Services: 911</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="events">
+        <h2>Local Festivals & Events</h2>
+        <div class="activities">
+            <div class="card">
+                <h3>🎭 Cultural Festival</h3>
+                <p><strong>March</strong> - Annual celebration of local traditions, music, and dance</p>
+            </div>
+            <div class="card">
+                <h3>🌾 Harvest Festival</h3>
+                <p><strong>October</strong> - Celebrate the bounty of the land with traditional ceremonies</p>
+            </div>
+            <div class="card">
+                <h3>🎵 Mountain Music Festival</h3>
+                <p><strong>December</strong> - Live performances featuring local and regional artists</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="reservationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeReservation()">&times;</span>
+            <h2>Make a Reservation</h2>
+            <form id="reservationForm" onsubmit="submitReservation(event)">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="hotel">Select Hotel/Accommodation *</label>
+                    <select id="hotel" name="hotel" required>
+                        <option value="">-- Choose an option --</option>
+                        <option value="Mount Nimba Lodge">Nimba Ecolodge Resort</option>
+                        <option value="Green Valley Guesthouse">Beer Garden</option>
+                        <option value="Summit View Hotel">Summit View Hotel</option>
+                        <option value="Eco Paradise Resort">Noble House Motel</option>
+                        <option value="Forest Edge Inn">Jackie's Guesthouse</option>
+                        <option value="Nimba Heritage Hotel">Pool Palace</option>
+                        <option value="Mountain Vista Lodge">Mountain Vista Lodge</option>
+                        <option value="Cultural Village Stay">Alvino Hotel</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="checkin">Check-in Date *</label>
+                    <input type="date" id="checkin" name="checkin" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="checkout">Check-out Date *</label>
+                    <input type="date" id="checkout" name="checkout" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="guests">Number of Guests *</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Special Requests or Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Any special requirements or questions?"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Submit Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>🌄Nimba County Tourism</p>
+        <br>
+        <p>Discover the natural beauty and rich culture of Nimba County, Liberia</p>
+        <br>
+        <h4>Contact Us</h4>
+        <p>info-explorenimba@gmail.com</p>
+        <p>+231776227440/+231888908267</p>
+        <br>
+        <p>Follow Us</p>
+        <p></p>
+        <p>&copy; 2025 Explore Nimba County. All rights reserved.</p>
+        
+    </footer>
+
+    <script>
+        // Hamburger Menu Toggle
+        function toggleMenu() {
+            const menu = document.getElementById('navMenu');
+            const hamburger = document.querySelector('.hamburger');
+            menu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        }
+
+        // Close Menu Function
+        function closeMenu() {
+            const menu = document.getElementById('navMenu');
+            const hamburger = document.querySelector('.hamburger');
+            menu.classList.remove('active');
+            hamburger.classList.remove('active');
+        }
+
+        // Open Reservation Modal
+        function openReservation() {
+            document.getElementById('reservationModal').style.display = 'flex';
+        }
+
+        // Close Reservation Modal
+        function closeReservation() {
+            document.getElementById('reservationModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('reservationModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        // Submit Reservation Form
+        function submitReservation(event) {
+            event.preventDefault();
+            
+            const form = event.target;
+            const formData = new FormData(form);
+            
+            let emailBody = 'NEW RESERVATION REQUEST\n\n';
+            emailBody += '========================\n\n';
+            emailBody += 'Name: ' + formData.get('name') + '\n';
+            emailBody += 'Email: ' + formData.get('email') + '\n';
+            emailBody += 'Phone: ' + formData.get('phone') + '\n';
+            emailBody += 'Hotel: ' + formData.get('hotel') + '\n';
+            emailBody += 'Check-in: ' + formData.get('checkin') + '\n';
+            emailBody += 'Check-out: ' + formData.get('checkout') + '\n';
+            emailBody += 'Number of Guests: ' + formData.get('guests') + '\n';
+            emailBody += 'Special Requests: ' + formData.get('message') + '\n';
+            
+            const subject = 'Nimba County Reservation - ' + formData.get('name');
+            const mailtoLink = 'mailto:harrisgjohnson04@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(emailBody);
+            
+            window.location.href = mailtoLink;
+            
+            alert('Your reservation request is being prepared. Your email client will open to send the reservation.');
+            closeReservation();
+            form.reset();
+        }
+
+        // Smooth Scroll for Navigation Links
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
